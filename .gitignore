@@ -1,0 +1,14 @@
+﻿bin/
+obj/
+.vs/
+*.user
+*.db
+*.tmp
+*.exe
+*.dll
+*.pfx
+*.p12
+*.pem
+*.snk
+TempDir_*/
+Temp.txt
